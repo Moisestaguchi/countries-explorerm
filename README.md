@@ -4,15 +4,20 @@ Aplicação SPA desenvolvida em Angular para explorar países do mundo com dados
 
 Projeto criado como desafio técnico para a **Bclouder**, com foco em arquitetura moderna, organização escalável e boas práticas de front-end.
 
-🔗 **[Ver demo ao vivo](#)** ← [ substituir pela URL da Vercel ]
+🔗 **[Ver demo ao vivo](#)** 
+👉 https://countries-explorerm.vercel.app/countries
 
 ---
 
 ## 📸 Preview
 
-| Lista de países | Detalhe do país |
-|---|---|
-| ![Lista](https://github.com/user-attachments/assets/c70e1004-3e8e-409d-be9a-823f5d1f7e73) | ![Detalhe](https://github.com/user-attachments/assets/33ac9ece-2175-47ec-9788-66c5ee203d6d) |
+## 📸 Preview
+
+### Lista de países
+![Lista](https://github.com/user-attachments/assets/c70e1004-3e8e-409d-be9a-823f5d1f7e73) 
+
+### Detalhe do país
+![Detalhe](https://github.com/user-attachments/assets/33ac9ece-2175-47ec-9788-66c5ee203d6d) |
 
 ---
 
@@ -118,7 +123,9 @@ O tema é controlado por variáveis CSS globais (`--bg`, `--card-bg`, `--text`, 
 ng build
 ```
 
-Arquivos gerados em `dist/countries-explorer/browser`.
+Arquivos finais disponíveis em:
+
+dist/countries-explorer/browser
 
 ---
 
