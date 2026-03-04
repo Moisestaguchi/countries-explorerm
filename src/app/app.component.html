@@ -1,0 +1,8 @@
+<header class="app-header">
+  <span class="app-header__title">Countries Explorer</span>
+  <button mat-icon-button (click)="themeService.toggle()">
+    <mat-icon>{{ themeService.darkMode ? 'light_mode' : 'dark_mode' }}</mat-icon>
+  </button>
+</header>
+
+<router-outlet />
